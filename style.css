@@ -1,0 +1,272 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+body{
+    background: url(garden\ hux.jpeg);
+    background-size: cover;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-repeat: no-repeat;
+}
+.title,
+.subtitle{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+
+}
+.header{
+    background: transparent;
+    border-bottom: 2px solid rgb(1, 0, 0);
+    width: 100%;
+    height: 90px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.header .navbar{
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header .navbar .logo-link{
+    width: 100px;
+    font-size: 20.7px;
+    font-weight: 900;
+    color: black;
+    text-transform: uppercase;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.header .navbar .logo-link span{
+    font-size: 19.7px;
+    font-weight: 300;
+    color: #ffffff;
+    letter-spacing: 2px;
+    padding: 2px;
+    margin-left: -1px;
+    transform: rotate(5deg);
+}
+.header .navbar .navigation{
+    display: flex;
+    gap: 0.6rem;
+}
+.header .navbar .navigation .link{
+    position: relative;
+    padding: 10px;
+    text-transform: capitalize;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 500;
+    transition: all 1s;
+}
+.header .navbar .navigation .link:hover{
+    color: orange;
+    font-size: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.header .navbar .controls{
+    display: flex;
+    gap: 1.2rem;
+    width: 50%;
+    justify-content: flex-end;
+}
+.header .navbar .controls .icon{
+    position: relative;
+    height: 34px;
+    width: 34px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 19px;
+    font-weight: 400;
+    color: #111;
+    transition: all 1s;
+    cursor: pointer;
+    border-radius: 90%;
+    border: 1.4px solid rgb(246, 246, 246);
+}
+.header .navbar .controls .icon:hover{
+    background-color: black;
+    color: #090808;
+}
+.menu{
+    display: none;
+}
+.container{
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto; 
+    padding: 1rem;
+}
+.home{
+    width: 100%;
+    height: 100vh;
+    min-height: 900px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.home .items{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+    gap: 2.4rem;
+    align-items: center;
+    padding-top: 70px;
+}
+.home .items .item{
+    width: 100%;
+}
+
+.home .items .item .content .title{
+    font-size: 44px;
+    color: #fff;
+}
+.home .items .item .content .desc{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 2rem 0rem;
+}
+.home .items .item .content .desc p{
+    font-size: 14px;
+    color: #eee;
+}
+
+.home .items .item .content .buttons{
+    width: 100%;
+}
+
+.home .items .item .content .btn{
+    font-size: 14px;
+    padding: 0.7rem 2.4rem;
+    border: 2px solid #fff2;
+    border-radius: 0 10px 0 10px;
+    color: #eee;
+    background: #ff5c05;
+    cursor: pointer;
+}
+.home .items .item .content .btn:hover{
+    color: #fff;
+    background: transparent;
+}
+.home .items .item .box{
+    width: 100%;
+    max-width: 340px;
+    margin: 0 auto;
+    background: linear-gradient(100deg,white,transparent,white);
+    display: flex;
+    padding: 2rem 1rem;
+    flex-direction: column;
+    gap: 2rem;
+    box-shadow: 2px 0 20px #aaa;
+
+}
+.home .items .item .box .line{
+    width: 100%;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.home .items .item .box .line label{
+    font-size: 15px;
+    font-weight: 400;
+    color: #333;
+}
+.home .items .item .box .line .input{
+    font-size: 15px;
+    line-height: 15px;
+    font-weight: 400;
+    color: #444;
+    padding:0.75rem 0.5rem;
+    border: 1px solid #333;
+    border-radius: 0 10px 0;
+    outline: none;
+    transition: all 1s;
+}
+.home .items .item .box .btn{
+    font-size: 15px;
+    line-height: 15px;
+    font-weight: 400;
+    color: #fff;
+    padding:0.75rem 0.5rem;
+    border: 2px solid #eee;
+    border-radius: 0 10px 0;
+    background: #ff5c05;
+    outline: none;
+    transition: all 1s;
+    cursor: pointer;
+}
+.home .items .item .box .btn:hover{
+    border-color: black;
+    background: transparent;
+    color: black;
+    transition: 2s;
+}
+
+
+@media (max-width:750px) {
+    #menu{
+        display: flex;
+    }
+     #controls{
+        position: fixed;
+        top: 0.5rem;
+        left: 0;
+        width: 100%;
+        display: flex;
+        padding: 0.5rem 2rem;
+        z-index: 1000;
+    }
+    .navigation{
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 100%;
+        max-width: 450px;
+        height: 100vh;
+        background-color: #26538A;
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+        justify-content: center;
+        box-shadow: 2px 2px 10px #fff;
+        z-index: 100;
+        align-items: center;
+    }
+      .navigation.active{
+        position: fixed;
+        top: 0;
+        right: 0%;
+    }
+    .home .items .item:nth-child(1) {
+    width: 100%;
+    grid-column: span 2;
+}
+   .home .items .item.box {
+    border: 1px solid #999;
+    margin-top: 2rem;
+}
+    .home .items .item.content .title{
+  text-align: center;
+}
+    .home .items .item.content .subtitle{
+  text-align: center;
+}
+    .home .items .item .content .buttons{
+        display: flex;
+        justify-content: center;
+        width: 100%;
+}
+
+}
